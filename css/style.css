@@ -1,0 +1,122 @@
+@charset "utf-8";
+
+.title-wrapper{
+  width: 500px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.portfolio-title{
+  text-align: center;
+}
+
+.title-name{
+  text-align: center;
+}
+
+.picture{
+  width: 300px;
+}
+
+.item-wrapper{
+  margin: 30px
+}
+
+.container{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+
+.bana-title{
+  text-align: center;
+}
+
+.images{
+  text-align: center;
+}
+
+.mini{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* 
+.thumb {
+  width: 250px;
+  margin: 30px 10px 0 10px;
+  cursor: pointer;
+}
+.a{
+  text-align: center;
+  margin: 0 50px;
+}
+.yoko{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+.c{
+  align-items: flex-end;
+  justify-content: center;
+  display: flex;
+} */
+
+/* h1{
+  font-size: 40px;
+  margin-right: 10px;
+  text-align: center;
+  margin-bottom: 17px;
+}  */
+
+/* .modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+} */
+/* 
+.modal:target {
+  display: block;
+} */
+
+/* .modal-img {
+  display: block;
+  width: 600px;
+  margin: 100px auto;
+  max-width: 90%;
+  max-height: 90%;
+} */
+/* .b{
+  margin-right: 25px;
+  display: flex;
+  justify-content: center;
+} */
+/* .mogi1{
+  margin: 0 61px 20px 61px;
+}
+.campus{
+  margin: 0 15px 0 15px;
+}
+.comp{
+  align-items: flex-start; 
+  display: flex;
+}
+.compimg{
+    height: auto;
+    margin: 0 7px;
+}
+.pomogi{
+  line-height: 0px;
+} */
+
+/* .container{
+  width: 600px;
+  margin:0 auto;
+}  */
